@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Backend.DevelopmentOfAccountingWebApplication</title>
+</head>
+<body>
+    <h1>Balance: {{ balance }}</h1>
+
+    <h2>Warehouse</h2>
+    <ul>
+        {% for product, qty in warehouse.items() %}
+            <li>{{ product }}: {{ qty }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
